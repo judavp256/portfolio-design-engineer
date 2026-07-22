@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingeniero de Diseño | Portafolio Luxury Dark & UI Architecture</title>
+  <meta name="description" content="Portafolio profesional de Ingeniero de Diseño especializado en Sistemas de Diseño, Interfaces WebGL 3D y Frontend de alto rendimiento.">
+  
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="Ingeniero de Diseño | Design Engineering & UI Architecture">
+  <meta property="og:description" content="Fusionando la precisión del código con la elegancia del diseño de interfaz a 60fps.">
+  <meta property="og:image" content="./assets/avatar.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Glow Cursor Background Follower -->
+  <div class="custom-cursor-glow" id="cursorGlow"></div>
+
+  <!-- Background Grid Pattern -->
+  <div class="bg-grid-pattern"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        Alex Rivera <span style="font-weight:300; opacity:0.6; margin-left:4px;">| Design Engineer</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">Sobre Mí</a></li>
+        <li><a href="#projects" class="nav-link">Proyectos</a></li>
+        <li><a href="#sandbox" class="nav-link">Design Sandbox</a></li>
+        <li><a href="#skills" class="nav-link">Especialidades</a></li>
+        <li><a href="#contact" class="btn-nav">Contactar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>❖ DESIGN ENGINEERING & UI ARCHITECTURE</span>
+        </div>
+        <h1 class="hero-title">Precision Code. Artisanal Design.</h1>
+        <p class="hero-subtitle">
+          Soy un <strong>Ingeniero de Diseño</strong> apasionado por conectar la estética de nivel cinematográfico con arquitecturas frontend robustas, sistemas de tokens flexibles y renderizado a 60fps.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            Explorar Proyectos <span>→</span>
+          </a>
+          <a href="#sandbox" class="btn-secondary">
+            Interactive Sandbox
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-wrapper">
+          <img src="./assets/avatar.jpg" alt="Ingeniero de Diseño - Portrait" class="avatar-img">
+          <div class="glass-badge-overlay">
+            <div class="badge-icon">⚡</div>
+            <div class="badge-text">
+              <strong>Frontend Ultra-Fast</strong>
+              <span>Core Web Vitals 100/100</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Counter Bar -->
+  <div class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">99.9%</div>
+        <div class="stat-label">Frame Smoothness (60 FPS)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">+150K</div>
+        <div class="stat-label">Líneas de Design System</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">&lt;0.2s</div>
+        <div class="stat-label">First Contentful Paint</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Accesibilidad W3C</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About / Philosophy Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// FILOSOFÍA DE TRABAJO</span>
+        <h2 class="section-title">La Intersección entre Arte & Código</h2>
+        <p class="section-description">
+          El rol del Design Engineer trasciende la frontera tradicional entre diseñador y desarrollador. Traduzco conceptos visuales complejos en sistemas escalables, matemáticamente precisos y accesibles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section class="section" id="projects" style="background: rgba(14, 15, 20, 0.3);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// PORTAFOLIO SELECCIONADO</span>
+        <h2 class="section-title">Proyectos Demostrativos de Alto Rendimiento</h2>
+        <p class="section-description">
+          Una muestra interactiva de sistemas de diseño, experiencias 3D en tiempo real y dashboards analíticos de estética luxury.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Todos los Proyectos</button>
+        <button class="filter-btn" data-filter="design-system">Design Systems</button>
+        <button class="filter-btn" data-filter="3d">3D & WebGL</button>
+        <button class="filter-btn" data-filter="analytics">Data & AI</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <div class="project-card" data-category="design-system">
+          <div class="project-thumb-container">
+            <span class="project-category-badge">DESIGN SYSTEM</span>
+            <img src="./assets/project1.jpg" alt="Aetheria Luxury Design System" class="project-thumb">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Aetheria Design System</h3>
+            <p class="project-desc">
+              Biblioteca de componentes de arquitectura multi-tema con soporte nativo para tokens CSS, accesibilidad WCAG AAA y animaciones cuánticas.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Design Tokens</span>
+              <span class="tag">Vanilla CSS</span>
+              <span class="tag">Storybook</span>
+              <span class="tag">Figma API</span>
+            </div>
+            <button class="project-btn-demo" data-project="1">
+              <span>Ver Detalles & Demo Interactivo</span> ↗
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="3d">
+          <div class="project-thumb-container">
+            <span class="project-category-badge">3D & WEBGL</span>
+            <img src="./assets/project2.jpg" alt="LuxConfig 3D Realtime Studio" class="project-thumb">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">LuxConfig 3D Real-time Configurator</h3>
+            <p class="project-desc">
+              Configurador interactivo 3D de materiales de lujo con simulación física de luz, shaders personalizados e interfaz flotante glassmorphic.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Three.js</span>
+              <span class="tag">GLSL Shaders</span>
+              <span class="tag">Canvas Math</span>
+              <span class="tag">WebGL</span>
+            </div>
+            <button class="project-btn-demo" data-project="2">
+              <span>Ver Detalles & Demo Interactivo</span> ↗
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="analytics">
+          <div class="project-thumb-container">
+            <span class="project-category-badge">DATA & AI</span>
+            <img src="./assets/project3.jpg" alt="Nova AI Luxury Analytics" class="project-thumb">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Nova AI Luxury Dashboard</h3>
+            <p class="project-desc">
+              Plataforma de monitoreo predictivo con visualizaciones geométricas de alta fidelidad, animaciones reactivas y modo noche abisal.
+            </p>
+            <div class="project-tags">
+              <span class="tag">D3.js</span>
+              <span class="tag">Chart Engine</span>
+              <span class="tag">Micro-interactions</span>
+              <span class="tag">TypeScript</span>
+            </div>
+            <button class="project-btn-demo" data-project="3">
+              <span>Ver Detalles & Demo Interactivo</span> ↗
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Design Sandbox Section -->
+  <section class="section" id="sandbox">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// INTERACTIVE EXPERIMENT</span>
+        <h2 class="section-title">Design Engineering Sandbox</h2>
+        <p class="section-description">
+          Prueba en tiempo real cómo los parámetros de tokens afectan dinámicamente el comportamiento visual y espacial de los componentes.
+        </p>
+      </div>
+
+      <div class="sandbox-wrapper">
+        <div class="sandbox-controls">
+          <div class="control-group">
+            <div class="control-label">
+              <label for="sliderRadius">Border Radius (Tokens)</label>
+              <span id="valRadius">12px</span>
+            </div>
+            <input type="range" id="sliderRadius" class="slider-input" min="0" max="32" value="12">
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <label for="sliderGlow">Glow & Shadow Elevation</label>
+              <span id="valGlow">15px</span>
+            </div>
+            <input type="range" id="sliderGlow" class="slider-input" min="0" max="40" value="15">
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <label for="selectAccent">Accent Metal Tone</label>
+              <span id="valAccent">Gold Metallic</span>
+            </div>
+            <select id="selectAccent" class="form-input" style="padding: 0.5rem 1rem;">
+              <option value="#d4af37">Gold Metallic (#d4af37)</option>
+              <option value="#e2e8f0">Platinum Silver (#e2e8f0)</option>
+              <option value="#38bdf8">Cyber Sapphire (#38bdf8)</option>
+              <option value="#emerald">Emerald Luxury (#10b981)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sandbox-preview-box">
+          <div class="interactive-luxury-card" id="sandboxCard">
+            <h4 class="card-sample-title">Live Token Reactive Card</h4>
+            <p class="card-sample-text">
+              Los cambios en los controles modifican las variables CSS raíz instantáneamente en el DOM a 60fps.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Grid Section -->
+  <section class="section" id="skills" style="background: rgba(14, 15, 20, 0.3);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// DOMINIOS TÉCNICOS</span>
+        <h2 class="section-title">Especialidades & Herramientas</h2>
+        <p class="section-description">
+          Un enfoque multidisciplinario combinando ingeniería de software, arquitectura CSS y prototipado rápido.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon">🎨</span>
+          <h3 class="skill-name">Design Systems Architecture</h3>
+          <p class="skill-desc">Creación de tokens tipográficos, paletas cromáticas accesibles y gobernanza de componentes a escala.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">⚡</span>
+          <h3 class="skill-name">Creative Frontend (HTML/CSS/JS)</h3>
+          <p class="skill-desc">Desarrollo modular sin overhead, animaciones CSS a 60fps y micro-interacciones sutiles.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🔮</span>
+          <h3 class="skill-name">3D & Canvas Graphics</h3>
+          <p class="skill-desc">Integración de Three.js, shaders GLSL y matemáticas de renderizado interactivo en la web.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🚀</span>
+          <h3 class="skill-name">Performance & Web Vitals</h3>
+          <p class="skill-desc">Optimización extrema de bundle size, carga crítica CSS/JS y tiempos de respuesta imperceptibles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// INICIEMOS UN PROYECTO</span>
+        <h2 class="section-title">¿Tienes una visión en mente?</h2>
+        <p class="section-description">
+          Disponible para proyectos seleccionados de consultoría, arquitectura frontend y desarrollo de experiencias web de alto nivel.
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <form id="contactForm">
+          <div class="form-group">
+            <label class="form-label" for="contactName">Tu Nombre o Empresa</label>
+            <input type="text" id="contactName" class="form-input" placeholder="ej. Sofia Martinez / Luxury Brand Inc." required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactEmail">Correo Electrónico</label>
+            <input type="email" id="contactEmail" class="form-input" placeholder="ej. sofia@empresa.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactMessage">Detalles del Proyecto</label>
+            <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Cuéntame sobre el alcance, diseño o arquitectura que requieres..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+            Enviar Mensaje <span>✉</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Container for Demos -->
+  <div class="modal-overlay" id="demoModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Alex Rivera | Ingeniero de Diseño & UI Architect. Desplegado en GitHub Pages a costo $0.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./main.js"></script>
+</body>
+</html>
